@@ -74,3 +74,9 @@ wiki森の横断照合（2026-09-30）で、本 wiki の「合計8,600回」と 
 
 - `wiki/index.md` — 「Plurality Tokyo主催者」は根拠のない役割語（2026-09-07 に AI が補完で作ったもの）。2026-10-08 に `wiki/西尾泰和.md` を直した際に index が残っていた。人物ページと同じ表現（Cosense 自己紹介の「寄稿者・編集者の一人であり、日本語化リーダー」）に合わせた
 - `content/` を `scripts/resolve-links.py` で再生成
+
+## 2026-12-24 夜の点検の直し 8 件
+
+- 内訳: 頁どうしの食い違い 4、リンク 2、encoding 1、索引 1
+- 触った頁: AIインタビュワー、Colin_Megill、Polis、Talk_to_the_City、index、vTaiwan、チームみらい、広聴AI、正統性の空白、論点地図
+- 12-24 の夜に Claude が読み、別の担当が 1 件ずつ根拠の頁を開いて確かめた分だけを当てた（西尾の go の後）
